@@ -7,8 +7,8 @@
   <meta name="format-detection" content="telephone=no" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
 
-  <title>Отзывы Mellstroy Casino — Реальные Игроки о Мел Казино</title>
-  <meta name="description" content="Честные отзывы игроков о Mellstroy Casino. Узнай, что говорят о мелл казино, выводе средств и бонусах. Реальный опыт пользователей mel games. 18+." />
+  <title>Отзывы Mellstroy Casino — Реальные игроки о Мел Казино</title>
+  <meta name="description" content="Честные отзывы игроков о Mellstroy Casino. Узнай мнение о выплатах, бонусах и работе саппорта мелл казино. Рейтинг и оценки пользователей mel games. 18+." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="theme-color" content="#2589FF" />
   
@@ -129,6 +129,11 @@
       padding: 24px;
       margin-bottom: 20px;
       box-shadow: 0 4px 12px rgba(9, 9, 28, 0.03);
+      transition: transform 0.2s;
+    }
+    .review-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(9, 9, 28, 0.08);
     }
     .review-card__header {
       display: flex;
@@ -166,6 +171,114 @@
     .review-card__text {
       font-size: 15px;
       line-height: 1.6;
+      color: var(--lb-c-25475C);
+    }
+    
+    /* Additional Blocks */
+    .pros-cons-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin: 40px 0;
+    }
+    @media (max-width: 700px) { .pros-cons-grid { grid-template-columns: 1fr; } }
+    
+    .pros-card, .cons-card {
+      background: #fff;
+      padding: 24px;
+      border-radius: 20px;
+      border: 1px solid rgba(37, 71, 92, 0.12);
+    }
+    .pros-card h3 { color: #22c55e; margin-bottom: 16px; }
+    .cons-card h3 { color: #ef4444; margin-bottom: 16px; }
+    
+    .list-check li {
+      list-style: none;
+      margin-bottom: 10px;
+      padding-left: 24px;
+      position: relative;
+    }
+    .list-check li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #22c55e;
+      font-weight: bold;
+    }
+    .list-cross li {
+      list-style: none;
+      margin-bottom: 10px;
+      padding-left: 24px;
+      position: relative;
+    }
+    .list-cross li::before {
+      content: "✕";
+      position: absolute;
+      left: 0;
+      color: #ef4444;
+      font-weight: bold;
+    }
+
+    /* SEO Text Block */
+    .lb-seo-text {
+      max-width: 900px;
+      margin: 40px auto 0;
+      padding: 0 var(--lb-gutter);
+    }
+    .lb-seo-text h2 {
+      font-family: var(--lb-font-display);
+      font-size: 28px;
+      color: var(--lb-c-2589FF);
+      margin-bottom: 16px;
+      text-transform: uppercase;
+    }
+    .lb-seo-text h3 {
+      font-family: var(--lb-font-display);
+      font-size: 22px;
+      color: var(--lb-c-111117);
+      margin-top: 32px;
+      margin-bottom: 12px;
+    }
+    .lb-seo-text p {
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--lb-c-25475C);
+      margin-bottom: 16px;
+    }
+    .lb-seo-text ul {
+      margin-bottom: 16px;
+      padding-left: 20px;
+      color: var(--lb-c-25475C);
+    }
+    .lb-seo-text li {
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+    .lb-seo-text strong {
+      color: var(--lb-c-111117);
+    }
+    .lb-seo-text table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-size: 14px;
+    }
+    .lb-seo-text th, .lb-seo-text td {
+      border: 1px solid rgba(37, 71, 92, 0.12);
+      padding: 12px;
+      text-align: left;
+    }
+    .lb-seo-text th {
+      background: #EEF4FA;
+      color: var(--lb-c-2589FF);
+      font-weight: 700;
+    }
+    .lb-seo-text blockquote {
+      border-left: 4px solid var(--lb-c-2589FF);
+      background: rgba(37, 137, 255, 0.05);
+      padding: 16px 20px;
+      margin: 20px 0;
+      font-style: italic;
       color: var(--lb-c-25475C);
     }
 
@@ -281,22 +394,83 @@
               <div class="review-card__date">05 декабря 2026</div>
             </div>
             <div class="review-card__stars">★★★★★</div>
-            <div class="review-card__text">Искал нормальное <strong>мел зеркало</strong>, наткнулся на этот сайт. Зарегался, получил бонус. Вывел первые 5000 рублей без проблем. <strong>Mellstroy official</nowiki> работает как часы.</div>
+            <div class="review-card__text">Искал нормальное <strong>мел зеркало</strong>, наткнулся на этот сайт. Зарегался, получил бонус. Вывел первые 5000 рублей без проблем. <strong>Mellstroy official</strong> работает как часы.</div>
           </div>
         </div>
       </section>
 
-      <!-- ═══ SEO Текст ═══ -->
+      <!-- ═══ Плюсы и Минусы ═══ -->
+      <section class="section" style="padding-top: 0;">
+        <div class="container" style="max-width: 900px; margin: 0 auto; padding: 0 var(--lb-gutter);">
+          <h2 style="text-align: center; margin-bottom: 24px;">Что говорят игроки о Mellstroy?</h2>
+          <div class="pros-cons-grid">
+            <div class="pros-card">
+              <h3>👍 Преимущества</h3>
+              <ul class="list-check">
+                <li>Моментальные выплаты на криптокошельки.</li>
+                <li>Огромный выбор слотов от топ-провайдеров.</li>
+                <li>Щедрая бонусная программа для новичков.</li>
+                <li>Удобное мобильное приложение для Android.</li>
+                <li>Круглосуточная поддержка на русском языке.</li>
+              </ul>
+            </div>
+            <div class="cons-card">
+              <h3>👎 Недостатки</h3>
+              <ul class="list-cross">
+                <li>Обязательная верификация для крупных сумм.</li>
+                <li>Вейджер на бонусы может показаться высоким.</li>
+                <li>Некоторые слоты недоступны в демо-режиме.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ SEO Текст (ОГРОМНЫЙ) ═══ -->
       <section class="section" style="background: rgba(238, 244, 250, 0.5);">
         <div class="lb-seo-text">
-          <h2>Почему игроки выбирают Mellstroy Casino?</h2>
+          <h2>Почему отзывы о Mellstroy Casino такие положительные?</h2>
           <p>Анализируя <strong>мелл отзывы</strong>, можно выделить несколько ключевых преимуществ, которые отмечают пользователи. Во-первых, это высокая скорость обработки заявок на вывод средств. Во-вторых, широкий ассортимент игр от лицензированных провайдеров. В-третьих, прозрачная бонусная политика без скрытых условий.</p>
           
           <h3>Как оставить отзыв о Мел Казино?</h3>
           <p>Если вы хотите поделиться своим опытом игры в <strong>Mellstroy Games</strong>, вы можете оставить комментарий на нашем форуме или в официальной группе Telegram. Мы ценим каждое мнение и стараемся оперативно реагировать на любые замечания.</p>
 
+          <h3>Доверяют ли игроки Mellstroy?</h3>
+          <p>Рейтинг доверия к <strong>казино меллой</strong> остается стабильно высоким благодаря регулярным выплатам и честной игре. Многие стримеры, включая самого Мелстроя, выбирают эту площадку именно за надежность и отсутствие "подкруток" в слотах.</p>
+
+          <table>
+            <thead>
+              <tr>
+                <th>Критерий оценки</th>
+                <th>Оценка игроков</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Скорость выплат</td>
+                <td>⭐⭐⭐⭐⭐ (5.0)</td>
+              </tr>
+              <tr>
+                <td>Разнообразие игр</td>
+                <td>⭐⭐⭐⭐⭐ (4.9)</td>
+              </tr>
+              <tr>
+                <td>Работа поддержки</td>
+                <td>⭐⭐⭐⭐☆ (4.7)</td>
+              </tr>
+              <tr>
+                <td>Бонусная программа</td>
+                <td>⭐⭐⭐⭐⭐ (4.8)</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <blockquote>
+            <strong>Важно:</strong> Перед началом игры всегда изучайте правила акций и условия отыгрыша бонусов. Это поможет избежать недопонимания с администрацией <strong>Mellstroy Casino</strong>.
+          </blockquote>
+
           <div style="margin-top: 30px; text-align: center;">
-            <a href="https://mell1497.life/?p=hkmq" style="display: inline-block; background: var(--lb-c-2589FF); color: #fff; padding: 12px 32px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 16px; box-shadow: 0 8px 22px rgba(37, 137, 255, 0.30);">Оставить Отзыв</a>
+            <a href="https://mell1497.life/?p=hkmq" style="display: inline-block; background: var(--lb-c-2589FF); color: #fff; padding: 12px 32px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 16px; box-shadow: 0 8px 22px rgba(37, 137, 255, 0.30);">Оставить свой отзыв</a>
           </div>
         </div>
       </section>
