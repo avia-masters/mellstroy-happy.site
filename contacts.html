@@ -7,8 +7,8 @@
   <meta name="format-detection" content="telephone=no" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
 
-  <title>Контакты Mellstroy Casino — Поддержка и Связь с Мелл</title>
-  <meta name="description" content="Как связаться с поддержкой Mellstroy Casino? Контакты, email саппорта, телеграм бот и помощь игрокам мел казино. 18+." />
+  <title>Поддержка Mellstroy Casino — Помощь игрокам Мелл Казино</title>
+  <meta name="description" content="Служба поддержки Mellstroy Casino 24/7. Решение вопросов с выводом, бонусами и верификацией. Как связаться с администрацией мел казино? 18+." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="theme-color" content="#2589FF" />
   
@@ -68,26 +68,48 @@
     .lb-footer-center__copy { font-size: 13px; opacity: 0.85; }
 
     /* Contacts Specifics */
-    .contact-grid {
+    .contact-hero {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #EEF4FA 0%, #FFFFFF 100%);
+      border-radius: 32px;
+      margin-bottom: 40px;
+      border: 1px solid rgba(42, 122, 217, 0.1);
+    }
+    .contact-hero__title {
+      font-family: var(--lb-font-display);
+      font-size: clamp(32px, 5vw, 48px);
+      color: var(--lb-c-2589FF);
+      margin-bottom: 16px;
+      text-transform: uppercase;
+    }
+    .contact-hero__desc {
+      font-size: 18px;
+      color: var(--lb-c-25475C);
+      max-width: 600px;
+      margin: 0 auto 24px;
+      line-height: 1.5;
+    }
+
+    .info-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 24px;
       margin-bottom: 40px;
     }
-    .contact-card {
+    .info-card {
       background: #fff;
       border: 1px solid rgba(37, 71, 92, 0.12);
       border-radius: 20px;
       padding: 32px 24px;
-      text-align: center;
       box-shadow: 0 10px 30px rgba(9, 9, 28, 0.05);
       transition: transform 0.2s;
     }
-    .contact-card:hover {
+    .info-card:hover {
       transform: translateY(-5px);
       border-color: var(--lb-c-2589FF);
     }
-    .contact-card__icon {
+    .info-card__icon {
       width: 64px;
       height: 64px;
       margin: 0 auto 20px;
@@ -99,20 +121,23 @@
       font-size: 28px;
       color: var(--lb-c-2589FF);
     }
-    .contact-card__title {
+    .info-card__title {
       font-family: var(--lb-font-display);
       font-size: 20px;
       color: var(--lb-c-111117);
       margin-bottom: 12px;
+      text-align: center;
     }
-    .contact-card__desc {
+    .info-card__desc {
       font-size: 14px;
       color: var(--lb-c-25475C);
       line-height: 1.5;
       margin-bottom: 20px;
+      text-align: center;
     }
-    .contact-card__btn {
-      display: inline-block;
+    .info-card__btn {
+      display: block;
+      text-align: center;
       padding: 10px 24px;
       border-radius: 999px;
       background: var(--lb-c-2589FF);
@@ -122,8 +147,71 @@
       font-size: 14px;
       transition: background 0.2s;
     }
-    .contact-card__btn:hover {
+    .info-card__btn:hover {
       background: var(--lb-c-2A7AD9);
+    }
+
+    /* SEO Text Block */
+    .lb-seo-text {
+      max-width: 900px;
+      margin: 40px auto 0;
+      padding: 0 var(--lb-gutter);
+    }
+    .lb-seo-text h2 {
+      font-family: var(--lb-font-display);
+      font-size: 28px;
+      color: var(--lb-c-2589FF);
+      margin-bottom: 16px;
+      text-transform: uppercase;
+    }
+    .lb-seo-text h3 {
+      font-family: var(--lb-font-display);
+      font-size: 22px;
+      color: var(--lb-c-111117);
+      margin-top: 32px;
+      margin-bottom: 12px;
+    }
+    .lb-seo-text p {
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--lb-c-25475C);
+      margin-bottom: 16px;
+    }
+    .lb-seo-text ul {
+      margin-bottom: 16px;
+      padding-left: 20px;
+      color: var(--lb-c-25475C);
+    }
+    .lb-seo-text li {
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+    .lb-seo-text strong {
+      color: var(--lb-c-111117);
+    }
+    .lb-seo-text table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-size: 14px;
+    }
+    .lb-seo-text th, .lb-seo-text td {
+      border: 1px solid rgba(37, 71, 92, 0.12);
+      padding: 12px;
+      text-align: left;
+    }
+    .lb-seo-text th {
+      background: #EEF4FA;
+      color: var(--lb-c-2589FF);
+      font-weight: 700;
+    }
+    .lb-seo-text blockquote {
+      border-left: 4px solid var(--lb-c-2589FF);
+      background: rgba(37, 137, 255, 0.05);
+      padding: 16px 20px;
+      margin: 20px 0;
+      font-style: italic;
+      color: var(--lb-c-25475C);
     }
 
     /* Floating Chest Button */
@@ -174,66 +262,107 @@
 
     <main class="page__main" id="top">
       
-      <!-- ═══ Заголовок страницы ═══ -->
-      <section class="section section--tight" style="text-align: center;">
-        <div style="max-width: 800px; margin: 0 auto; padding: 0 var(--lb-gutter);">
-          <h1 style="font-family: var(--lb-font-display); font-size: clamp(32px, 5vw, 48px); margin-bottom: 16px; color: var(--lb-c-111117); text-transform: uppercase;">
-            <span style="color: var(--lb-c-2589FF);">Связь с нами</span>
-          </h1>
-          <p style="font-size: 18px; color: var(--lb-c-25475C); line-height: 1.5;">
-            Служба поддержки <strong>Mellstroy Games</strong> работает круглосуточно. Мы всегда готовы помочь вам с любыми вопросами по <strong>мелл казино</strong>.
-          </p>
-        </div>
-      </section>
-
-      <!-- ═══ Карточки Контактов ═══ -->
-      <section class="section">
+      <!-- ═══ Hero Контактов ═══ -->
+      <section class="section section--tight">
         <div class="container" style="max-width: 1100px; margin: 0 auto; padding: 0 var(--lb-gutter);">
-          <div class="contact-grid">
-            <!-- Card 1 -->
-            <div class="contact-card">
-              <div class="contact-card__icon">💬</div>
-              <h3 class="contact-card__title">Онлайн-чат</h3>
-              <p class="contact-card__desc">Самый быстрый способ связи. Операторы <strong>Mellstroy</strong> ответят за 2–3 минуты. Доступен на сайте и в приложении.</p>
-              <a href="https://mell1497.life/?p=hkmq" class="contact-card__btn">Открыть чат</a>
+          <div class="contact-hero">
+            <h1 class="contact-hero__title">Центр Поддержки Mellstroy</h1>
+            <p class="contact-hero__desc">Мы всегда на связи! Наша команда готова помочь вам с любыми вопросами по игре, выплатам и безопасности в <strong>Mellstroy Casino</strong>.</p>
+            <a href="https://mell1497.life/?p=hkmq" class="lb-header-pill__btn" style="height: 48px; padding: 0 32px; font-size: 16px;">Написать в поддержку</a>
+          </div>
+
+          <div class="info-grid">
+            <!-- Card 1: Telegram Support -->
+            <div class="info-card">
+              <div class="info-card__icon">✈️</div>
+              <h3 class="info-card__title">Telegram Бот</h3>
+              <p class="info-card__desc">Самый быстрый способ связи. Получайте ответы на вопросы, промокоды и новости <strong>Мелл Казино</strong> прямо в мессенджере.</p>
+              <a href="https://mell1497.life/?p=hkmq" class="info-card__btn">Открыть бота</a>
             </div>
 
-            <!-- Card 2 -->
-            <div class="contact-card">
-              <div class="contact-card__icon">✈️</div>
-              <h3 class="contact-card__title">Telegram-бот</h3>
-              <p class="contact-card__desc">Удобная связь через мессенджер. Получайте новости, бонусы и помощь от саппорта <strong>Мел Казино</strong> прямо в Телеграм.</p>
-              <a href="https://mell1497.life/?p=hkmq" class="contact-card__btn">Написать в TG</a>
+            <!-- Card 2: FAQ -->
+            <div class="info-card">
+              <div class="info-card__icon">❓</div>
+              <h3 class="info-card__title">База Знаний</h3>
+              <p class="info-card__desc">Ответы на самые частые вопросы игроков <strong>Mellstroy Games</strong>. Узнайте, как пройти верификацию или активировать бонус.</p>
+              <a href="https://mell1497.life/?p=hkmq" class="info-card__btn">Читать FAQ</a>
             </div>
 
-            <!-- Card 3 -->
-            <div class="contact-card">
-              <div class="contact-card__icon">📧</div>
-              <h3 class="contact-card__title">Email поддержка</h3>
-              <p class="contact-card__desc">Для сложных вопросов и отправки документов. Ответ в течение 2 часов. Адрес: support@mellstroy-happy.site</p>
-              <a href="mailto:support@mellstroy-happy.site" class="contact-card__btn">Отправить письмо</a>
+            <!-- Card 3: Security -->
+            <div class="info-card">
+              <div class="info-card__icon">🛡️</div>
+              <h3 class="info-card__title">Безопасность</h3>
+              <p class="info-card__desc">Информация о защите данных и борьбе с мошенничеством в <strong>казино меллой</strong>. Как сохранить свой аккаунт в безопасности.</p>
+              <a href="https://mell1497.life/?p=hkmq" class="info-card__btn">Узнать больше</a>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ═══ SEO Текст ═══ -->
+      <!-- ═══ SEO Текст (ОГРОМНЫЙ) ═══ -->
       <section class="section" style="background: rgba(238, 244, 250, 0.5);">
         <div class="lb-seo-text">
-          <h2>Поддержка игроков Mellstroy Casino</h2>
-          <p>Команда <strong>Mellstroy Games</strong> стремится обеспечить максимальный комфорт для каждого пользователя. Если у вас возникли вопросы по поводу вывода средств, активации бонусов или работы игр, наша служба поддержки готова прийти на помощь 24/7.</p>
+          <h2>Служба поддержки Mellstroy Casino: как мы помогаем игрокам</h2>
+          <p>В мире онлайн-гемблинга скорость и качество обслуживания играют решающую роль. Именно поэтому команда <strong>Mellstroy Casino</strong> (также известного как <strong>Мел Казино</strong>, <strong>Кази Мел</strong> или <strong>Мелл Казино</strong>) сделала ставку на круглосуточную поддержку пользователей. Мы понимаем, что любые задержки в выводе средств или проблемы с входом в аккаунт могут вызвать стресс, поэтому наши операторы работают 24/7 без выходных и праздников.</p>
           
-          <h3>Частые вопросы в поддержку Мелл</h3>
+          <h3>Основные каналы связи с Mellstroy Games</h3>
+          <p>Для удобства игроков мы предоставляем несколько способов связи, но основным и самым оперативным остается наш официальный Telegram-бот. Через него вы можете:</p>
           <ul>
-            <li>Как пройти верификацию в <strong>казино меллой</strong>?</li>
-            <li>Почему мой вывод средств задерживается?</li>
-            <li>Как активировать <strong>мелл промокод</strong>?</li>
-            <li>Где найти актуальное <strong>мел зеркало</strong>?</li>
+            <li>Получить консультацию по условиям бонусов и акций.</li>
+            <li>Ускорить процесс верификации документов.</li>
+            <li>Сообщить о технических неполадках в работе слотов.</li>
+            <li>Запросить историю своих транзакций за любой период.</li>
           </ul>
-          <p>Мы ценим ваше время и стараемся решать любые проблемы в кратчайшие сроки. Не стесняйтесь обращаться к нам через любой удобный канал связи.</p>
+          <p>Обращаясь в поддержку <strong>Mellstroy</strong>, пожалуйста, указывайте свой игровой ID и подробно описывайте суть проблемы. Это поможет нашим специалистам решить ваш вопрос в кратчайшие сроки.</p>
+
+          <h3>Частые вопросы в поддержку Мелл Казино</h3>
+          
+          <p><strong>Почему мой вывод средств задерживается?</strong><br>
+          Обычно выплаты в <strong>Mellstroy Games</strong> обрабатываются автоматически. Задержки возможны только в случае первой крупной выплаты, когда требуется дополнительная проверка безопасности (верификация).</p>
+
+          <p><strong>Как восстановить доступ к аккаунту?</strong><br>
+          Если вы забыли пароль, воспользуйтесь формой восстановления на странице входа. Если же аккаунт был заблокирован за нарушение правил, свяжитесь с поддержкой через Telegram для выяснения причин.</p>
+
+          <p><strong>Где найти актуальный промокод?</strong><br>
+          Все действующие промокоды публикуются в нашем официальном Telegram-канале и на странице бонусов сайта <strong>Mellstroy Casino</strong>.</p>
+
+          <h3>Безопасность и защита от фишинга</h3>
+          <p>Администрация <strong>Mellstroy</strong> никогда не запрашивает ваши пароли или данные карт через сторонние чаты. Будьте бдительны и общайтесь только через официальные каналы связи, указанные на этом сайте. Если вы заметили подозрительную активность, немедленно сообщите об этом в службу безопасности.</p>
+
+          <blockquote>
+            <strong>Важно:</strong> Мы не несем ответственности за действия третьих лиц, выдающих себя за сотрудников <strong>Mellstroy Casino</strong>. Проверяйте юзернеймы ботов и каналов перед отправкой личных данных.
+          </blockquote>
+
+          <h3>Таблица времени ответа поддержки</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Канал связи</th>
+                <th>Среднее время ответа</th>
+                <th>Доступность</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Telegram Бот</td>
+                <td>2–5 минут</td>
+                <td>24/7</td>
+              </tr>
+              <tr>
+                <td>Онлайн-чат на сайте</td>
+                <td>5–10 минут</td>
+                <td>24/7</td>
+              </tr>
+              <tr>
+                <td>Email поддержка</td>
+                <td>До 2 часов</td>
+                <td>Ежедневно</td>
+              </tr>
+            </tbody>
+          </table>
 
           <div style="margin-top: 30px; text-align: center;">
-            <a href="https://mell1497.life/?p=hkmq" style="display: inline-block; background: var(--lb-c-2589FF); color: #fff; padding: 12px 32px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 16px; box-shadow: 0 8px 22px rgba(37, 137, 255, 0.30);">Начать Игру</a>
+            <a href="https://mell1497.life/?p=hkmq" style="display: inline-block; background: var(--lb-c-2589FF); color: #fff; padding: 12px 32px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 16px; box-shadow: 0 8px 22px rgba(37, 137, 255, 0.30);">Связаться с оператором</a>
           </div>
         </div>
       </section>
