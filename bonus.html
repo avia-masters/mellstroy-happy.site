@@ -289,68 +289,69 @@
       .lb-bonus-light__step-bottom { white-space: normal; }
     }
 
-    /* SEO Text Block */
-    .lb-seo-text {
-      max-width: 900px;
-      margin: 40px auto 0;
-      padding: 0 var(--lb-gutter);
+    /* Strategy & Calendar Blocks */
+    .strategy-box {
+      background: #fff;
+      border-left: 5px solid var(--lb-c-2589FF);
+      padding: 24px;
+      border-radius: 12px;
+      margin: 30px 0;
+      box-shadow: 0 4px 12px rgba(9, 9, 28, 0.05);
     }
-    .lb-seo-text h2 {
-      font-family: var(--lb-font-display);
-      font-size: 28px;
-      color: var(--lb-c-2589FF);
-      margin-bottom: 16px;
-      text-transform: uppercase;
+    .calendar-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin: 30px 0;
     }
-    .lb-seo-text h3 {
-      font-family: var(--lb-font-display);
-      font-size: 22px;
-      color: var(--lb-c-111117);
-      margin-top: 32px;
-      margin-bottom: 12px;
-    }
-    .lb-seo-text p {
-      font-size: 15px;
-      line-height: 1.6;
-      color: var(--lb-c-25475C);
-      margin-bottom: 16px;
-    }
-    .lb-seo-text ul {
-      margin-bottom: 16px;
-      padding-left: 20px;
-      color: var(--lb-c-25475C);
-    }
-    .lb-seo-text li {
-      margin-bottom: 8px;
-      font-size: 15px;
-    }
-    .lb-seo-text strong {
-      color: var(--lb-c-111117);
-    }
-    .lb-seo-text table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 20px 0;
-      font-size: 14px;
-    }
-    .lb-seo-text th, .lb-seo-text td {
-      border: 1px solid rgba(37, 71, 92, 0.12);
-      padding: 12px;
-      text-align: left;
-    }
-    .lb-seo-text th {
+    .calendar-item {
       background: #EEF4FA;
-      color: var(--lb-c-2589FF);
+      padding: 16px;
+      border-radius: 12px;
+      text-align: center;
+      border: 1px solid rgba(42, 122, 217, 0.1);
+    }
+    .calendar-day {
       font-weight: 700;
+      color: var(--lb-c-2589FF);
+      margin-bottom: 8px;
+      display: block;
     }
-    .lb-seo-text blockquote {
-      border-left: 4px solid var(--lb-c-2589FF);
-      background: rgba(37, 137, 255, 0.05);
-      padding: 16px 20px;
-      margin: 20px 0;
-      font-style: italic;
-      color: var(--lb-c-25475C);
+
+    /* VIP Levels */
+    .vip-levels {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin: 30px 0;
     }
+    .vip-card {
+      background: #fff;
+      border: 1px solid rgba(37, 71, 92, 0.12);
+      border-radius: 16px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.2s;
+    }
+    .vip-card:hover { transform: translateY(-5px); border-color: var(--lb-c-2589FF); }
+    .vip-name { font-weight: 700; font-size: 18px; margin-bottom: 10px; color: var(--lb-c-111117); }
+    .vip-perk { font-size: 14px; color: var(--lb-c-25475C); margin-bottom: 4px; }
+
+    /* Comparison Block */
+    .comparison-block {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin: 30px 0;
+    }
+    @media (max-width: 700px) { .comparison-block { grid-template-columns: 1fr; } }
+    .comp-card {
+      background: #f8faff;
+      padding: 24px;
+      border-radius: 16px;
+      border: 1px solid rgba(37, 71, 92, 0.08);
+    }
+    .comp-title { font-weight: 700; color: var(--lb-c-2589FF); margin-bottom: 12px; font-size: 18px; }
 
     /* Floating Chest Button */
     .floating-chest {
@@ -479,6 +480,100 @@
               <a class="lb-bonus-light__btn" href="https://mell1497.life/?p=hkmq" title="Забрать бонус Mellstroy">Пополнить Счет</a>
             </div>
             <p class="lb-bonus-light__hint">Минимальная сумма для активации каждого этапа — 500 рублей.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ Стратегия отыгрыша ═══ -->
+      <section class="section" style="padding-top: 0;">
+        <div class="container" style="max-width: 900px; margin: 0 auto; padding: 0 var(--lb-gutter);">
+          <div class="strategy-box">
+            <h3 style="color: var(--lb-c-2589FF); margin-bottom: 16px;">🧠 Как правильно отыграть бонус?</h3>
+            <ul style="list-style: none; padding: 0; margin: 0;">
+              <li style="margin-bottom: 12px; display: flex; gap: 10px;">
+                <span style="color: var(--lb-c-2589FF); font-weight: bold;">1.</span>
+                <div><strong>Выбирайте слоты с высоким RTP:</strong> Игры вроде <em>Gates of Olympus</em> или <em>Sweet Bonanza</em> помогают выполнять условия стабильнее.</div>
+              </li>
+              <li style="margin-bottom: 12px; display: flex; gap: 10px;">
+                <span style="color: var(--lb-c-2589FF); font-weight: bold;">2.</span>
+                <div><strong>Следите за лимитом ставки:</strong> Не превышайте максимальную ставку (обычно 50-100₽), иначе прогресс обнулится.</div>
+              </li>
+              <li style="display: flex; gap: 10px;">
+                <span style="color: var(--lb-c-2589FF); font-weight: bold;">3.</span>
+                <div><strong>Избегайте запрещенных игр:</strong> Live-казино и настольные игры часто имеют нулевой вклад в отыгрыш. Проверяйте правила акции.</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ Календарь Акций ═══ -->
+      <section class="section" style="padding-top: 0; background: rgba(238, 244, 250, 0.3);">
+        <div class="container" style="max-width: 900px; margin: 0 auto; padding: 0 var(--lb-gutter);">
+          <h2 style="text-align: center; margin-bottom: 24px; color: var(--lb-c-111117);">📅 Календарь акций Mellstroy</h2>
+          <div class="calendar-grid">
+            <div class="calendar-item">
+              <span class="calendar-day">Понедельник</span>
+              <p style="font-size: 14px; margin: 0;">Начисление кэшбэка за прошлую неделю.</p>
+            </div>
+            <div class="calendar-item">
+              <span class="calendar-day">Среда</span>
+              <p style="font-size: 14px; margin: 0;">"Бешеная среда" — удвоенные фриспины при депозите.</p>
+            </div>
+            <div class="calendar-item">
+              <span class="calendar-day">Пятница</span>
+              <p style="font-size: 14px; margin: 0;">Старт крупных турниров с призовыми фондами.</p>
+            </div>
+            <div class="calendar-item">
+              <span class="calendar-day">Выходные</span>
+              <p style="font-size: 14px; margin: 0;">Релоад-бонусы (дополнительные % к пополнению).</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ VIP Уровни ═══ -->
+      <section class="section" style="padding-top: 0;">
+        <div class="container" style="max-width: 900px; margin: 0 auto; padding: 0 var(--lb-gutter);">
+          <h2 style="text-align: center; margin-bottom: 24px; color: var(--lb-c-111117);">🏆 Программа лояльности</h2>
+          <div class="vip-levels">
+            <div class="vip-card">
+              <div class="vip-name">🥉 Bronze</div>
+              <div class="vip-perk">Кэшбэк 5%</div>
+              <div class="vip-perk">Поддержка 24/7</div>
+            </div>
+            <div class="vip-card">
+              <div class="vip-name">🥈 Silver</div>
+              <div class="vip-perk">Кэшбэк 10%</div>
+              <div class="vip-perk">Персональные промокоды</div>
+            </div>
+            <div class="vip-card">
+              <div class="vip-name">🥇 Gold</div>
+              <div class="vip-perk">Кэшбэк 15%</div>
+              <div class="vip-perk">Личный менеджер</div>
+            </div>
+            <div class="vip-card" style="border-color: var(--lb-c-2589FF); background: #f0f8ff;">
+              <div class="vip-name" style="color: var(--lb-c-2589FF);">💎 Platinum</div>
+              <div class="vip-perk">Кэшбэк до 25%</div>
+              <div class="vip-perk">Закрытые турниры</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ Сравнение Бонусов ═══ -->
+      <section class="section" style="padding-top: 0; background: rgba(238, 244, 250, 0.3);">
+        <div class="container" style="max-width: 900px; margin: 0 auto; padding: 0 var(--lb-gutter);">
+          <h2 style="text-align: center; margin-bottom: 24px; color: var(--lb-c-111117);">⚖️ Что выбрать новичку?</h2>
+          <div class="comparison-block">
+            <div class="comp-card">
+              <div class="comp-title">💰 Бонус на депозит</div>
+              <p style="font-size: 14px; line-height: 1.5;">Дает больше средств для игры, но требует вложений. Идеален для тех, кто готов играть серьезно и сразу увеличить банкролл в несколько раз.</p>
+            </div>
+            <div class="comp-card">
+              <div class="comp-title">🎁 Бездепозитный (FS)</div>
+              <p style="font-size: 14px; line-height: 1.5;">Позволяет попробовать казино бесплатно. Обычно имеет более высокий вейджер, но идеален для теста новых слотов без риска собственными средствами.</p>
+            </div>
           </div>
         </div>
       </section>
