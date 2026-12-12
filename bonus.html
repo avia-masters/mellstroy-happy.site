@@ -353,6 +353,98 @@
     }
     .comp-title { font-weight: 700; color: var(--lb-c-2589FF); margin-bottom: 12px; font-size: 18px; }
 
+    /* Transparency Block */
+    .transparency-box {
+      background: linear-gradient(135deg, #EEF4FA 0%, #FFFFFF 100%);
+      border: 1px solid rgba(42, 122, 217, 0.1);
+      border-radius: 24px;
+      padding: 32px;
+      margin: 40px 0;
+      box-shadow: 0 10px 30px rgba(9, 9, 28, 0.05);
+    }
+    .transparency-list {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0 0 0;
+    }
+    .transparency-list li {
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 15px;
+      color: var(--lb-c-25475C);
+    }
+    .transparency-list li::before {
+      content: "✓";
+      color: var(--lb-c-2589FF);
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    /* SEO Text Block */
+    .lb-seo-text {
+      max-width: 900px;
+      margin: 40px auto 0;
+      padding: 0 var(--lb-gutter);
+    }
+    .lb-seo-text h2 {
+      font-family: var(--lb-font-display);
+      font-size: 28px;
+      color: var(--lb-c-2589FF);
+      margin-bottom: 16px;
+      text-transform: uppercase;
+    }
+    .lb-seo-text h3 {
+      font-family: var(--lb-font-display);
+      font-size: 22px;
+      color: var(--lb-c-111117);
+      margin-top: 32px;
+      margin-bottom: 12px;
+    }
+    .lb-seo-text p {
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--lb-c-25475C);
+      margin-bottom: 16px;
+    }
+    .lb-seo-text ul {
+      margin-bottom: 16px;
+      padding-left: 20px;
+      color: var(--lb-c-25475C);
+    }
+    .lb-seo-text li {
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+    .lb-seo-text strong {
+      color: var(--lb-c-111117);
+    }
+    .lb-seo-text table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-size: 14px;
+    }
+    .lb-seo-text th, .lb-seo-text td {
+      border: 1px solid rgba(37, 71, 92, 0.12);
+      padding: 12px;
+      text-align: left;
+    }
+    .lb-seo-text th {
+      background: #EEF4FA;
+      color: var(--lb-c-2589FF);
+      font-weight: 700;
+    }
+    .lb-seo-text blockquote {
+      border-left: 4px solid var(--lb-c-2589FF);
+      background: rgba(37, 137, 255, 0.05);
+      padding: 16px 20px;
+      margin: 20px 0;
+      font-style: italic;
+      color: var(--lb-c-25475C);
+    }
+
     /* Floating Chest Button */
     .floating-chest {
       position: fixed;
@@ -578,6 +670,22 @@
         </div>
       </section>
 
+      <!-- ═══ Прозрачность и Честность (НОВЫЙ БЛОК) ═══ -->
+      <section class="section" style="padding-top: 0;">
+        <div class="container" style="max-width: 900px; margin: 0 auto; padding: 0 var(--lb-gutter);">
+          <div class="transparency-box">
+            <h2 style="text-align: center; color: var(--lb-c-111117); margin-bottom: 16px;">🛡️ Прозрачность и Честность Mellstroy</h2>
+            <p style="text-align: center; color: var(--lb-c-25475C); max-width: 600px; margin: 0 auto 24px;">Мы ценим вашу игру и постоянно улучшаем условия. В отличие от многих площадок, Mellstroy Casino открыто пересматривает свои правила в пользу игроков.</p>
+            <ul class="transparency-list">
+              <li><strong>2026 год:</strong> Снизили вейджер с x45 до x35 для всех новых игроков.</li>
+              <li><strong>Скорость:</strong> Увеличили лимиты на мгновенный вывод для верифицированных аккаунтов.</li>
+              <li><strong>Поддержка:</strong> Теперь операторы отвечают в чате в среднем за 90 секунд.</li>
+              <li><strong>Безопасность:</strong> Внедрена двухфакторная аутентификация для защиты ваших средств.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       <!-- ═══ SEO Текст (ОГРОМНЫЙ) ═══ -->
       <section class="section" style="background: rgba(238, 244, 250, 0.5);">
         <div class="lb-seo-text">
@@ -597,6 +705,43 @@
 
           <h3>VIP-программа и Кэшбэк</h3>
           <p>Для постоянных игроков в <strong>Mellstroy Casino</strong> предусмотрена система уровней. Чем выше ваш статус, тем больше привилегий вы получаете: от увеличенного кэшбэка до персональных подарков на день рождения. Кэшбэк начисляется автоматически каждое утро понедельника на основной баланс без необходимости отыгрыша.</p>
+
+          <h3>Таблица сравнения бонусов в Mellstroy</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Тип бонуса</th>
+                <th>Размер</th>
+                <th>Условия</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Приветственный</td>
+                <td>До 600%</td>
+                <td>На первые 4 депозита</td>
+              </tr>
+              <tr>
+                <td>Кэшбэк</td>
+                <td>До 15%</td>
+                <td>Еженедельно, без вейджера</td>
+              </tr>
+              <tr>
+                <td>День Рождения</td>
+                <td>Индивидуально</td>
+                <td>Для VIP игроков</td>
+              </tr>
+              <tr>
+                <td>Фриспины</td>
+                <td>До 500 FS</td>
+                <td>В популярных слотах</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <blockquote>
+            <strong>Совет эксперта:</strong> Всегда активируйте бонус в личном кабинете перед внесением депозита. Если вы забудете это сделать, поддержка может не начислить вам приветственный пакет задним числом.
+          </blockquote>
 
           <div style="margin-top: 30px; text-align: center;">
             <a href="https://mell1497.life/?p=hkmq" style="display: inline-block; background: var(--lb-c-2589FF); color: #fff; padding: 12px 32px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 16px; box-shadow: 0 8px 22px rgba(37, 137, 255, 0.30);">Проверить Актуальные Акции</a>
