@@ -68,13 +68,36 @@
     .lb-footer-center__copy { font-size: 13px; opacity: 0.85; }
 
     /* VIP Specifics */
-    .vip-levels {
+    .vip-hero {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #EEF4FA 0%, #FFFFFF 100%);
+      border-radius: 32px;
+      margin-bottom: 40px;
+      border: 1px solid rgba(42, 122, 217, 0.1);
+    }
+    .vip-hero__title {
+      font-family: var(--lb-font-display);
+      font-size: clamp(32px, 5vw, 48px);
+      color: var(--lb-c-2589FF);
+      margin-bottom: 16px;
+      text-transform: uppercase;
+    }
+    .vip-hero__desc {
+      font-size: 18px;
+      color: var(--lb-c-25475C);
+      max-width: 600px;
+      margin: 0 auto 24px;
+      line-height: 1.5;
+    }
+
+    .vip-levels-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
       gap: 24px;
-      margin-top: 30px;
+      margin-bottom: 40px;
     }
-    .vip-card {
+    .vip-level-card {
       background: #fff;
       border: 1px solid rgba(37, 71, 92, 0.12);
       border-radius: 20px;
@@ -83,45 +106,136 @@
       transition: transform 0.2s, box-shadow 0.2s;
       box-shadow: 0 4px 12px rgba(9, 9, 28, 0.05);
     }
-    .vip-card:hover {
+    .vip-level-card:hover {
       transform: translateY(-5px);
       box-shadow: 0 12px 24px rgba(37, 137, 255, 0.15);
       border-color: var(--lb-c-2589FF);
     }
-    .vip-card__icon {
+    .vip-level-card.platinum {
+      border-color: var(--lb-c-2589FF);
+      background: linear-gradient(135deg, #f0f8ff 0%, #ffffff 100%);
+    }
+    .vip-icon {
       font-size: 48px;
       margin-bottom: 16px;
     }
-    .vip-card__title {
+    .vip-name {
       font-family: var(--lb-font-display);
       font-size: 24px;
       color: var(--lb-c-111117);
       margin-bottom: 12px;
     }
-    .vip-card__desc {
-      font-size: 15px;
-      color: var(--lb-c-25475C);
-      line-height: 1.5;
-      margin-bottom: 20px;
+    .vip-cashback {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--lb-c-2589FF);
+      margin-bottom: 16px;
     }
-    .vip-card__list {
+    .vip-perks {
       list-style: none;
       padding: 0;
       text-align: left;
       margin-bottom: 20px;
     }
-    .vip-card__list li {
+    .vip-perks li {
       margin-bottom: 8px;
       font-size: 14px;
-      color: var(--lb-c-111117);
+      color: var(--lb-c-25475C);
       display: flex;
       align-items: center;
       gap: 8px;
     }
-    .vip-card__list li::before {
+    .vip-perks li::before {
       content: "✓";
       color: var(--lb-c-2589FF);
       font-weight: bold;
+    }
+
+    /* Additional Blocks */
+    .feature-block {
+      background: #fff;
+      border: 1px solid rgba(37, 71, 92, 0.12);
+      border-radius: 20px;
+      padding: 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 12px rgba(9, 9, 28, 0.05);
+    }
+    .feature-block h3 {
+      font-family: var(--lb-font-display);
+      font-size: 22px;
+      color: var(--lb-c-111117);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .feature-block p {
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--lb-c-25475C);
+    }
+
+    /* SEO Text Block */
+    .lb-seo-text {
+      max-width: 900px;
+      margin: 40px auto 0;
+      padding: 0 var(--lb-gutter);
+    }
+    .lb-seo-text h2 {
+      font-family: var(--lb-font-display);
+      font-size: 28px;
+      color: var(--lb-c-2589FF);
+      margin-bottom: 16px;
+      text-transform: uppercase;
+    }
+    .lb-seo-text h3 {
+      font-family: var(--lb-font-display);
+      font-size: 22px;
+      color: var(--lb-c-111117);
+      margin-top: 32px;
+      margin-bottom: 12px;
+    }
+    .lb-seo-text p {
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--lb-c-25475C);
+      margin-bottom: 16px;
+    }
+    .lb-seo-text ul {
+      margin-bottom: 16px;
+      padding-left: 20px;
+      color: var(--lb-c-25475C);
+    }
+    .lb-seo-text li {
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+    .lb-seo-text strong {
+      color: var(--lb-c-111117);
+    }
+    .lb-seo-text table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-size: 14px;
+    }
+    .lb-seo-text th, .lb-seo-text td {
+      border: 1px solid rgba(37, 71, 92, 0.12);
+      padding: 12px;
+      text-align: left;
+    }
+    .lb-seo-text th {
+      background: #EEF4FA;
+      color: var(--lb-c-2589FF);
+      font-weight: 700;
+    }
+    .lb-seo-text blockquote {
+      border-left: 4px solid var(--lb-c-2589FF);
+      background: rgba(37, 137, 255, 0.05);
+      padding: 16px 20px;
+      margin: 20px 0;
+      font-style: italic;
+      color: var(--lb-c-25475C);
     }
 
     /* Floating Chest Button */
@@ -172,82 +286,169 @@
 
     <main class="page__main" id="top">
       
-      <!-- ═══ Заголовок страницы ═══ -->
-      <section class="section section--tight" style="text-align: center;">
-        <div style="max-width: 800px; margin: 0 auto; padding: 0 var(--lb-gutter);">
-          <h1 style="font-family: var(--lb-font-display); font-size: clamp(32px, 5vw, 48px); margin-bottom: 16px; color: var(--lb-c-111117); text-transform: uppercase;">
-            <span style="color: var(--lb-c-2589FF);">VIP Клуб</span> Mellstroy
-          </h1>
-          <p style="font-size: 18px; color: var(--lb-c-25475C); line-height: 1.5;">
-            Эксклюзивные привилегии для самых активных игроков <strong>Mellstroy Games</strong>. Повышай статус и получай максимум от <strong>мелл казино</strong>.
-          </p>
-        </div>
-      </section>
+      <!-- ═══ Hero VIP ═══ -->
+      <section class="section section--tight">
+        <div class="container" style="max-width: 1100px; margin: 0 auto; padding: 0 var(--lb-gutter);">
+          <div class="vip-hero">
+            <h1 class="vip-hero__title">VIP Клуб Mellstroy</h1>
+            <p class="vip-hero__desc">Эксклюзивные привилегии для самых активных игроков <strong>Mellstroy Games</strong>. Повышай статус и получай максимум от <strong>мелл казино</strong>.</p>
+            <a href="https://mell1497.life/?p=hkmq" class="lb-header-pill__btn" style="height: 48px; padding: 0 32px; font-size: 16px;">Начать Игру</a>
+          </div>
 
-      <!-- ═══ Уровни VIP ═══ -->
-      <section class="section">
-        <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 var(--lb-gutter);">
-          <div class="vip-levels">
+          <div class="vip-levels-grid">
             <!-- Level 1 -->
-            <div class="vip-card">
-              <div class="vip-card__icon">🥉</div>
-              <h3 class="vip-card__title">Bronze</h3>
-              <p class="vip-card__desc">Стартовый уровень для всех новых игроков <strong>Мел Казино</strong>.</p>
-              <ul class="vip-card__list">
-                <li>Кэшбэк 5%</li>
-                <li>Доступ к базовым турнирам</li>
+            <div class="vip-level-card">
+              <div class="vip-icon">🥉</div>
+              <h3 class="vip-name">Bronze</h3>
+              <div class="vip-cashback">5%</div>
+              <ul class="vip-perks">
+                <li>Базовый кэшбэк</li>
+                <li>Доступ к турнирам</li>
                 <li>Стандартная поддержка</li>
               </ul>
             </div>
 
             <!-- Level 2 -->
-            <div class="vip-card">
-              <div class="vip-card__icon">🥈</div>
-              <h3 class="vip-card__title">Silver</h3>
-              <p class="vip-card__desc">Для тех, кто регулярно играет в <strong>mel slots</strong>.</p>
-              <ul class="vip-card__list">
-                <li>Кэшбэк 10%</li>
-                <li>Повышенные лимиты вывода</li>
+            <div class="vip-level-card">
+              <div class="vip-icon">🥈</div>
+              <h3 class="vip-name">Silver</h3>
+              <div class="vip-cashback">10%</div>
+              <ul class="vip-perks">
+                <li>Повышенный кэшбэк</li>
+                <li>Быстрые выплаты</li>
                 <li>Персональные промокоды</li>
               </ul>
             </div>
 
             <!-- Level 3 -->
-            <div class="vip-card">
-              <div class="vip-card__icon">🥇</div>
-              <h3 class="vip-card__title">Gold</h3>
-              <p class="vip-card__desc">Премиум статус в <strong>Mellstroy Casino</strong> с особыми условиями.</p>
-              <ul class="vip-card__list">
-                <li>Кэшбэк 15%</li>
+            <div class="vip-level-card">
+              <div class="vip-icon">🥇</div>
+              <h3 class="vip-name">Gold</h3>
+              <div class="vip-cashback">15%</div>
+              <ul class="vip-perks">
+                <li>Высокий кэшбэк</li>
                 <li>Личный менеджер</li>
-                <li>Быстрые выплаты без очереди</li>
+                <li>Увеличенные лимиты</li>
               </ul>
             </div>
 
             <!-- Level 4 -->
-            <div class="vip-card" style="border-color: var(--lb-c-2589FF); background: #f0f8ff;">
-              <div class="vip-card__icon">💎</div>
-              <h3 class="vip-card__title" style="color: var(--lb-c-2589FF);">Platinum</h3>
-              <p class="vip-card__desc">Элитный клуб <strong>Мелл Вип</strong> для настоящих хайроллеров.</p>
-              <ul class="vip-card__list">
-                <li>Кэшбэк до 25%</li>
-                <li>Эксклюзивные подарки</li>
+            <div class="vip-level-card platinum">
+              <div class="vip-icon">💎</div>
+              <h3 class="vip-name" style="color: var(--lb-c-2589FF);">Platinum</h3>
+              <div class="vip-cashback">25%</div>
+              <ul class="vip-perks">
+                <li>Максимальный кэшбэк</li>
+                <li>VIP-поддержка 24/7</li>
                 <li>Закрытые турниры</li>
-                <li>Индивидуальные бонусы</li>
+                <li>Эксклюзивные подарки</li>
               </ul>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ═══ SEO Текст ═══ -->
+      <!-- ═══ Дополнительные Блоки ═══ -->
+      <section class="section" style="padding-top: 0;">
+        <div class="container" style="max-width: 900px; margin: 0 auto; padding: 0 var(--lb-gutter);">
+          
+          <!-- Block 1: How to level up -->
+          <div class="feature-block">
+            <h3>🚀 Как повысить свой статус?</h3>
+            <p>В <strong>Mellstroy Casino</strong> уровень зависит от вашей активности. Делайте ставки на реальные деньги в слотах и live-играх, чтобы накапливать баллы лояльности. Чем выше ваш статус, тем быстрее вы переходите на следующий уровень. Статус пересчитывается каждый месяц, но достигнутые привилегии сохраняются.</p>
+          </div>
+
+          <!-- Block 2: Personal Manager -->
+          <div class="feature-block">
+            <h3>👤 Персональный VIP-менеджер</h3>
+            <p>Игроки со статусом Gold и Platinum получают доступ к личному менеджеру. Это ваш персональный помощник в мире <strong>Мелл Казино</strong>, который поможет с любыми вопросами, ускорит вывод средств и подберет индивидуальные бонусы под ваш стиль игры.</p>
+          </div>
+
+          <!-- Block 3: Exclusive Tournaments -->
+          <div class="feature-block">
+            <h3>🏆 Закрытые VIP-турниры</h3>
+            <p>Только для обладателей высоких статусов в <strong>Mellstroy Games</strong> проводятся закрытые турниры с огромными призовыми фондами и минимальной конкуренцией. Здесь разыгрываются не только деньги, но и ценные призы, включая технику Apple и автомобили.</p>
+          </div>
+
+          <!-- Block 4: Gifts & Merch -->
+          <div class="feature-block">
+            <h3>🎁 Подарки и Мерч</h3>
+            <p>В честь дней рождения и праздников активные игроки <strong>казино меллой</strong> получают реальные подарки. Это может быть фирменный мерч Mellstroy, гаджеты или крупные денежные бонусы без вейджера.</p>
+          </div>
+
+          <!-- Block 5: Higher Limits -->
+          <div class="feature-block">
+            <h3>💰 Повышенные лимиты</h3>
+            <p>Статус VIP открывает доступ к увеличенным лимитам на вывод средств. Если обычные игроки ограничены суточными рамками, то участники программы лояльности <strong>Mellstroy</strong> могут выводить крупные суммы за один раз без дополнительных проверок.</p>
+          </div>
+
+           <!-- Block 6: Cashback Details -->
+           <div class="feature-block">
+            <h3>💸 Детали кэшбэка</h3>
+            <p>Кэшбэк в <strong>Mellstroy Casino</strong> начисляется автоматически каждый понедельник. Для VIP-игроков он рассчитывается от суммы чистого проигрыша за неделю и не требует отыгрыша. Это реальная возможность вернуть часть средств и продолжить игру.</p>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ═══ SEO Текст (ОГРОМНЫЙ) ═══ -->
       <section class="section" style="background: rgba(238, 244, 250, 0.5);">
         <div class="lb-seo-text">
-          <h2>Как стать VIP игроком Mellstroy?</h2>
-          <p>Программа лояльности <strong>Mellstroy Games</strong> автоматически отслеживает вашу активность. Чем больше вы играете в <strong>казино меллой</strong>, тем быстрее растете по уровням. Для получения статуса <strong>мелл вип</strong> не нужно подавать специальных заявок — просто делайте ставки на реальные деньги.</p>
+          <h2>Программа лояльности Mellstroy Casino: полный обзор для mellstroy games</h2>
+          <p>В современном онлайн-гемблинге важно не только играть, но и получать вознаграждение за свою активность. Именно для этого в <strong>Mellstroy Casino</strong> (также известном как <strong>Мел Казино</strong>, <strong>Кази Мел</strong> или <strong>Мелл Казино</strong>) разработана многоуровневая система лояльности. Она позволяет постоянным клиентам чувствовать себя особенными и получать реальные финансовые преимущества.</p>
           
-          <h3>Преимущества высокого статуса</h3>
-          <p>Игроки со статусом Gold и Platinum в <strong>Mellstroy Casino</strong> получают доступ к персональному менеджеру, который помогает с любыми вопросами 24/7. Также для них доступны увеличенные лимиты на вывод средств и участие в закрытых турнирах с огромными призовыми фондами.</p>
+          <h3>Преимущества высокого статуса в Мелл Казино</h3>
+          <p>Чем выше ваш уровень в системе <strong>Mellstroy Games</strong>, тем больше привилегий вы открываете для себя. Это не просто виртуальные значки, а реальные инструменты для увеличения банкролла:</p>
+          <ul>
+            <li><strong>Увеличенный кэшбэк:</strong> Возврат до 25% от проигранных средств каждую неделю.</li>
+            <li><strong>Приоритетная поддержка:</strong> Ваши запросы обрабатываются вне общей очереди.</li>
+            <li><strong>Индивидуальные условия:</strong> Персональные бонусы, разработанные специально под ваш стиль игры.</li>
+          </ul>
+
+          <h3>Сравнение уровней VIP программы</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Уровень</th>
+                <th>Кэшбэк</th>
+                <th>Менеджер</th>
+                <th>Лимиты</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Bronze</td>
+                <td>5%</td>
+                <td>—</td>
+                <td>Стандартные</td>
+              </tr>
+              <tr>
+                <td>Silver</td>
+                <td>10%</td>
+                <td>—</td>
+                <td>Повышенные</td>
+              </tr>
+              <tr>
+                <td>Gold</td>
+                <td>15%</td>
+                <td>Да</td>
+                <td>Высокие</td>
+              </tr>
+              <tr>
+                <td>Platinum</td>
+                <td>25%</td>
+                <td>VIP</td>
+                <td>Максимальные</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h3>Как стать VIP игроком Mellstroy?</h3>
+          <p>Для получения статуса <strong>мелл вип</strong> не нужно подавать специальных заявок. Система автоматически отслеживает вашу активность в <strong>казино меллой</strong>. Просто играйте в любимые слоты, делайте ставки в live-казино и участвуйте в турнирах. Ваш прогресс можно отслеживать в личном кабинете.</p>
+
+          <blockquote>
+            <strong>Совет:</strong> Чтобы быстрее достичь статуса Platinum, сосредоточьтесь на играх с высоким RTP и участвуйте в еженедельных акциях от <strong>Mellstroy Casino</strong>.
+          </blockquote>
 
           <div style="margin-top: 30px; text-align: center;">
             <a href="https://mell1497.life/?p=hkmq" style="display: inline-block; background: var(--lb-c-2589FF); color: #fff; padding: 12px 32px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 16px; box-shadow: 0 8px 22px rgba(37, 137, 255, 0.30);">Начать Игру и Получить Статус</a>
